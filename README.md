@@ -20,7 +20,7 @@ I'm a student and indie developer, and the founder of **Kirby Systems**. I ship 
       <a href="https://get-rivet.com"><img src="assets/rivet.webp" alt="RIVET Overview screen with live CPU, memory, GPU and network readings"></a>
       <h3>RIVET</h3>
       <p>A native Windows system manager (.NET 10 + WPF). Live hardware stats, signed-process verification, startup impact ratings, plain-English tweaks, and <b>Ask RIVET</b>, a local AI that answers questions about your PC without sending anything off it. 3.7 adds <b>Spark</b>, an assistant you can call up over any app with one shortcut, answers that show the measurements behind them, before-and-after proof for every fix, and a model picker sized to your PC, and it idles at about a tenth of the CPU 3.6 used. 3.7.8 (December 2026) protects essential Windows services, has a better reminder prompt, and makes the Guard page honest.</p>
-      <p><img src="https://img.shields.io/badge/live-Microsoft_Store-166534?style=flat-square" alt="Live on the Microsoft Store"> <img src="https://img.shields.io/badge/Store_installs-33-3E4552?style=flat-square" alt="33 Store installs"></p>
+      <p><img src="https://img.shields.io/badge/live-Microsoft_Store-166534?style=flat-square" alt="Live on the Microsoft Store"> <img src="https://img.shields.io/badge/Store_installs-93-3E4552?style=flat-square" alt="93 Store installs"></p>
       <p><a href="https://apps.microsoft.com/detail/9nvh0c7jzk0m?cid=github">Microsoft Store</a> · <a href="https://get-rivet.com">get-rivet.com</a></p>
     </td>
     <td width="42%" valign="top">
