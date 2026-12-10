@@ -16,7 +16,7 @@
 
     <text x="72" y="92" font-family="Consolas, 'Cascadia Mono', ui-monospace, monospace" font-size="15" letter-spacing="2.4" fill="#596070">KIRBY SYSTEMS · FOUNDER</text>
     <text x="66" y="196" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="104" font-weight="700" letter-spacing="-4" fill="#0E1116">Will Kirby<tspan fill="#E0560A">.</tspan></text>
-    <text x="72" y="248" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="25" fill="#3E4552">I build software that stays on <tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" fill="#0E1116">your</tspan> device — private, local, fast.</text>
+    <text x="72" y="248" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="25" fill="#3E4552">I build software that stays on <tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" fill="#0E1116">your</tspan> device: private, local, fast.</text>
 
     <g transform="translate(866 118)">
       <rect width="340" height="84" rx="20" fill="rgba(255,255,255,0.72)" stroke="rgba(255,255,255,0.95)"/>
